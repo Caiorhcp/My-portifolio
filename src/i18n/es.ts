@@ -155,7 +155,7 @@ export const es: Dictionary = {
     role: "Rol",
     stack: "Tecnologías",
     open: "Abrir el proyecto",
-    buy: "Comprar en Agensi · US$ 12",
+    buy: "Comprar · US$ 12",
     openFree: "Veritas gratuito (open source)",
     code: "Código en GitHub",
     privateCode: "Código privado, de cliente.",
