@@ -51,7 +51,7 @@ export const PROJECTS: Project[] = [
       pt: {
         tagline: "Skill paga que transforma o agente de IA num engenheiro sênior, à venda na Agensi",
         description:
-          "O Veritas Pro é uma skill única, vendida na Agensi por US$ 12, com oito módulos em português e inglês: quatro blueprints de produção (Next.js, Vite + React com API em Bun + Hono, Django e React Native com Expo) e quatro módulos especialistas (SEO local, economia de tokens, auditoria de LGPD e cobrança com Stripe). Cada blueprint constrói o projeto completo passo a passo, monta o design system com atomic design, compara decisões de arquitetura e migra código bagunçado sem parar o sistema. Por baixo está o Veritas gratuito e open source: plugin para Claude Code, CLI no npm, extensão para editores e site em três idiomas.",
+          "O Veritas Pro é uma skill única, vendida na Agensi por US$ 5, com oito módulos em português e inglês: quatro blueprints de produção (Next.js, Vite + React com API em Bun + Hono, Django e React Native com Expo) e quatro módulos especialistas (SEO local, economia de tokens, auditoria de LGPD e cobrança com Stripe). Cada blueprint constrói o projeto completo passo a passo, monta o design system com atomic design, compara decisões de arquitetura e migra código bagunçado sem parar o sistema. Por baixo está o Veritas gratuito e open source: plugin para Claude Code, CLI no npm, extensão para editores e site em três idiomas.",
         role: "Autor: produto pago, módulos, projetos-modelo, plugin, CLI, extensão e site",
         highlights: [
           "Uma skill, oito módulos: o agente lê um roteador curto, escolhe o módulo do pedido e carrega só ele, para ter profundidade sem lotar o contexto.",
@@ -68,7 +68,7 @@ export const PROJECTS: Project[] = [
           "Licença MIT, inspirado no Prumo, da St. Joseph Works.",
         ],
         alts: [
-          "Página do Veritas Pro na Agensi, com o preço de US$ 12 e o botão de compra",
+          "Página do Veritas Pro na Agensi, com o preço de US$ 5 e o botão de compra",
           "Página inicial do Veritas com o terminal animado criando um projeto",
           "Cartões das convenções por stack no site do Veritas",
           "Página da extensão do Veritas, com o botão para baixar o .vsix e o passo a passo de instalação",
@@ -80,7 +80,7 @@ export const PROJECTS: Project[] = [
       en: {
         tagline: "A paid skill that turns your AI agent into a senior engineer, sold on Agensi",
         description:
-          "Veritas Pro is a single skill sold on Agensi for US$ 12, with eight modules in English and Portuguese: four production blueprints (Next.js, Vite + React with a Bun + Hono API, Django, and React Native with Expo) and four specialist modules (local SEO, token economy, LGPD privacy audit and Stripe billing). Each blueprint builds the complete project step by step, sets up a design system with atomic design, weighs architecture decisions and migrates messy code without stopping the system. Underneath is the free, open source Veritas: a Claude Code plugin, a CLI on npm, an editor extension and a website in three languages.",
+          "Veritas Pro is a single skill sold on Agensi for US$ 5, with eight modules in English and Portuguese: four production blueprints (Next.js, Vite + React with a Bun + Hono API, Django, and React Native with Expo) and four specialist modules (local SEO, token economy, LGPD privacy audit and Stripe billing). Each blueprint builds the complete project step by step, sets up a design system with atomic design, weighs architecture decisions and migrates messy code without stopping the system. Underneath is the free, open source Veritas: a Claude Code plugin, a CLI on npm, an editor extension and a website in three languages.",
         role: "Author: paid product, modules, starter projects, plugin, CLI, extension and website",
         highlights: [
           "One skill, eight modules: the agent reads a short router, picks the module the request needs and loads only that, so it gets depth without flooding the context.",
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
           "MIT license, inspired by Prumo, by St. Joseph Works.",
         ],
         alts: [
-          "Veritas Pro page on Agensi, with the US$ 12 price and the buy button",
+          "Veritas Pro page on Agensi, with the US$ 5 price and the buy button",
           "Veritas home page with the animated terminal creating a project",
           "Cards for the per-stack conventions on the Veritas website",
           "Veritas extension page, with the .vsix download button and installation steps",
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
       es: {
         tagline: "Una skill de pago que convierte al agente de IA en un ingeniero sénior, a la venta en Agensi",
         description:
-          "Veritas Pro es una sola skill, vendida en Agensi por US$ 12, con ocho módulos en inglés y portugués: cuatro blueprints de producción (Next.js, Vite + React con API en Bun + Hono, Django y React Native con Expo) y cuatro módulos especializados (SEO local, ahorro de tokens, auditoría de LGPD y cobros con Stripe). Cada blueprint construye el proyecto completo paso a paso, arma el design system con atomic design, compara decisiones de arquitectura y migra código desordenado sin detener el sistema. Debajo está Veritas gratuito y open source: plugin para Claude Code, CLI en npm, extensión para editores y sitio en tres idiomas.",
+          "Veritas Pro es una sola skill, vendida en Agensi por US$ 5, con ocho módulos en inglés y portugués: cuatro blueprints de producción (Next.js, Vite + React con API en Bun + Hono, Django y React Native con Expo) y cuatro módulos especializados (SEO local, ahorro de tokens, auditoría de LGPD y cobros con Stripe). Cada blueprint construye el proyecto completo paso a paso, arma el design system con atomic design, compara decisiones de arquitectura y migra código desordenado sin detener el sistema. Debajo está Veritas gratuito y open source: plugin para Claude Code, CLI en npm, extensión para editores y sitio en tres idiomas.",
         role: "Autor: producto de pago, módulos, proyectos base, plugin, CLI, extensión y sitio",
         highlights: [
           "Una skill, ocho módulos: el agente lee un enrutador corto, elige el módulo del pedido y carga solo ese, para tener profundidad sin llenar el contexto.",
@@ -126,7 +126,7 @@ export const PROJECTS: Project[] = [
           "Licencia MIT, inspirado en Prumo, de St. Joseph Works.",
         ],
         alts: [
-          "Página de Veritas Pro en Agensi, con el precio de US$ 12 y el botón de compra",
+          "Página de Veritas Pro en Agensi, con el precio de US$ 5 y el botón de compra",
           "Página de inicio de Veritas con el terminal animado creando un proyecto",
           "Tarjetas de las convenciones por stack en el sitio de Veritas",
           "Página de la extensión de Veritas, con el botón para descargar el .vsix y el paso a paso de instalación",

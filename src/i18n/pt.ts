@@ -154,7 +154,7 @@ export const pt = {
     role: "Papel",
     stack: "Tecnologias",
     open: "Abrir o projeto",
-    buy: "Comprar · US$ 12",
+    buy: "Comprar · US$ 5",
     openFree: "Veritas gratuito (open source)",
     code: "Código no GitHub",
     privateCode: "Código privado, de cliente.",
