@@ -20,6 +20,8 @@ export interface Project {
   site?: string;
   /** Site com versão por idioma: /en e /es depois do endereço (o português fica na raiz). */
   siteLocalized?: boolean;
+  /** Página de venda do produto (vira o botão principal do projeto). */
+  store?: string;
   /** Telas reais em /public/img. */
   images: { src: string; width: number; height: number }[];
   tone: "brand" | "ochre" | "stone";
@@ -29,12 +31,14 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     slug: "veritas",
-    name: "Veritas",
+    name: "Veritas Pro",
     year: "2026",
-    stack: ["Claude Code", "Next.js", "TypeScript", "Node.js", "VS Code API", "esbuild", "Python"],
+    stack: ["Agent Skills", "Claude Code", "Next.js", "Vite", "Hono", "Django", "React Native", "TypeScript", "Python"],
     repo: "https://github.com/Caiorhcp/veritas",
     site: "https://veritasdev.vercel.app",
+    store: "https://www.agensi.io/skills/veritas-pro-production-blueprints-for-web-mobile",
     images: [
+      { src: "/img/veritas-pro-agensi.webp", width: 1440, height: 900 },
       { src: "/img/veritas-inicio.webp", width: 1440, height: 900 },
       { src: "/img/veritas-stacks.webp", width: 1440, height: 900 },
       { src: "/img/veritas-extensao.webp", width: 1440, height: 900 },
@@ -45,13 +49,18 @@ export const PROJECTS: Project[] = [
     tone: "brand",
     text: {
       pt: {
-        tagline: "Convenções de engenharia para agentes de IA, open source",
+        tagline: "Skill paga que transforma o agente de IA num engenheiro sênior, à venda na Agensi",
         description:
-          "Um plugin para Claude Code com uma convenção por stack (Vite, Next.js, NestJS, Django, React Native, Python, Bun + Hono) e regras gerais de princípios, LGPD e atomic design. Vem com a CLI create-veritas, publicada no npm, que cria um projeto já funcionando com as convenções escritas dentro dele, uma extensão para VS Code, Cursor e Windsurf que escreve as mesmas convenções no formato de cada assistente de IA, e um site de documentação em três idiomas.",
-        role: "Autor: plugin, CLI, extensão, site e documentação",
+          "O Veritas Pro é uma skill única, vendida na Agensi por US$ 12, com oito módulos em português e inglês: quatro blueprints de produção (Next.js, Vite + React com API em Bun + Hono, Django e React Native com Expo) e quatro módulos especialistas (SEO local, economia de tokens, auditoria de LGPD e cobrança com Stripe). Cada blueprint constrói o projeto completo passo a passo, monta o design system com atomic design, compara decisões de arquitetura e migra código bagunçado sem parar o sistema. Por baixo está o Veritas gratuito e open source: plugin para Claude Code, CLI no npm, extensão para editores e site em três idiomas.",
+        role: "Autor: produto pago, módulos, projetos-modelo, plugin, CLI, extensão e site",
         highlights: [
-          "20 skills em português, cada uma conferida contra a versão da lib que descreve, com 21 testes validando o formato.",
-          "Plugin 2.1: instalar o Veritas instala junto o Ponytail, de Dietrich Gebert (MIT), e o Graphify, da Graphify Labs (Apache-2.0), com a skill oficial empacotada sem alterações. A skill mapa-do-codigo diz quando o grafo compensa e quando a busca comum basta.",
+          "Uma skill, oito módulos: o agente lê um roteador curto, escolhe o módulo do pedido e carrega só ele, para ter profundidade sem lotar o contexto.",
+          "Quatro projetos-modelo testados de verdade antes de publicar (tipagem, testes e build em todos; lint e testes com Postgres real onde se aplica): Next.js com Better Auth e Drizzle; Vite + Hono com sessão em cookie e OpenAPI gerado dos schemas; Django 6 com HTMX e CSP; Expo com EAS Update.",
+          "Design system igual nos quatro: orçamento de cores 60-30-10, escala tipográfica, grade de espaçamento, tema claro e escuro, e átomos, moléculas e organismos com acessibilidade por componente.",
+          "Módulos especialistas: auditoria de SEO local com 38 verificações, auditoria de LGPD com mapa de dados e roteiro de incidente na ANPD, Stripe com créditos que nunca são dados ou gastos duas vezes, e um método para medir e cortar desperdício de tokens.",
+          "Aprovada na verificação de segurança e na revisão da Agensi; recebimento em USDC pelo Zoneless.",
+          "Base gratuita: 25 skills open source em português, cada uma conferida contra a versão da lib que descreve, com 21 testes validando o formato.",
+          "Plugin 2.3: instalar o Veritas instala junto o Ponytail, de Dietrich Gebert (MIT), e o Graphify, da Graphify Labs (Apache-2.0), com a skill oficial empacotada sem alterações. A skill mapa-do-codigo diz quando o grafo compensa e quando a busca comum basta.",
           "CLI create-veritas no npm: gera projetos Vite e Next.js que compilam de primeira, com .veritas/, AGENTS.md e CLAUDE.md; init adiciona as convenções a um projeto existente sem tocar no que já está escrito.",
           "Toda pergunta da CLI tem uma flag; num terminal sem ninguém, resposta que falta é erro, nunca um padrão escolhido em silêncio.",
           "Extensão para VS Code, Cursor e Windsurf: escreve as regras no formato nativo de Cursor (.mdc), Copilot, Windsurf, Cline, Roo, Continue, CLAUDE.md, AGENTS.md e GEMINI.md, com painel de skills, projeto novo e comandos do Graphify. Distribuída por download manual do .vsix no site.",
@@ -59,6 +68,7 @@ export const PROJECTS: Project[] = [
           "Licença MIT, inspirado no Prumo, da St. Joseph Works.",
         ],
         alts: [
+          "Página do Veritas Pro na Agensi, com o preço de US$ 12 e o botão de compra",
           "Página inicial do Veritas com o terminal animado criando um projeto",
           "Cartões das convenções por stack no site do Veritas",
           "Página da extensão do Veritas, com o botão para baixar o .vsix e o passo a passo de instalação",
@@ -68,13 +78,18 @@ export const PROJECTS: Project[] = [
         ],
       },
       en: {
-        tagline: "Open source engineering conventions for AI agents",
+        tagline: "A paid skill that turns your AI agent into a senior engineer, sold on Agensi",
         description:
-          "A Claude Code plugin with one convention per stack (Vite, Next.js, NestJS, Django, React Native, Python, Bun + Hono) plus general rules on principles, data protection and atomic design. It ships with the create-veritas CLI, published on npm, which creates a working project with the conventions written inside it; an extension for VS Code, Cursor and Windsurf that writes the same conventions in each AI assistant's own format; and a documentation site in three languages.",
-        role: "Author: plugin, CLI, extension, website and docs",
+          "Veritas Pro is a single skill sold on Agensi for US$ 12, with eight modules in English and Portuguese: four production blueprints (Next.js, Vite + React with a Bun + Hono API, Django, and React Native with Expo) and four specialist modules (local SEO, token economy, LGPD privacy audit and Stripe billing). Each blueprint builds the complete project step by step, sets up a design system with atomic design, weighs architecture decisions and migrates messy code without stopping the system. Underneath is the free, open source Veritas: a Claude Code plugin, a CLI on npm, an editor extension and a website in three languages.",
+        role: "Author: paid product, modules, starter projects, plugin, CLI, extension and website",
         highlights: [
-          "20 skills written in Portuguese, each checked against the version of the library it describes, with 21 tests validating the format.",
-          "Plugin 2.1: installing Veritas also installs Ponytail, by Dietrich Gebert (MIT), and Graphify, by Graphify Labs (Apache-2.0), whose official skill is packaged unchanged. The mapa-do-codigo skill says when the graph pays off and when plain search is enough.",
+          "One skill, eight modules: the agent reads a short router, picks the module the request needs and loads only that, so it gets depth without flooding the context.",
+          "Four starter projects tested for real before release (type checks, tests and builds for all; lint and real-Postgres tests where they apply): Next.js with Better Auth and Drizzle; Vite + Hono with cookie sessions and OpenAPI generated from the schemas; Django 6 with HTMX and CSP; Expo with EAS Update.",
+          "The same design system method in all four: a 60-30-10 color budget, type scale, spacing grid, light and dark themes, and atoms, molecules and organisms with accessibility per component.",
+          "Specialist modules: a 38-check local SEO audit, an LGPD audit with a data map and an ANPD incident playbook, Stripe credits that are never granted or spent twice, and a method to measure and cut token waste.",
+          "Passed Agensi's security scan and review; payouts in USDC through Zoneless.",
+          "Free foundation: 25 open source skills in Portuguese, each checked against the version of the library it describes, with 21 tests validating the format.",
+          "Plugin 2.3: installing Veritas also installs Ponytail, by Dietrich Gebert (MIT), and Graphify, by Graphify Labs (Apache-2.0), whose official skill is packaged unchanged. The mapa-do-codigo skill says when the graph pays off and when plain search is enough.",
           "create-veritas CLI on npm: generates Vite and Next.js projects that build on the first try, with .veritas/, AGENTS.md and CLAUDE.md; init adds the conventions to an existing project without touching what is already written.",
           "Every CLI question has a flag; in a terminal with no one on the other side, a missing answer is an error, never a silently chosen default.",
           "Extension for VS Code, Cursor and Windsurf: writes the rules in the native format of Cursor (.mdc), Copilot, Windsurf, Cline, Roo, Continue, CLAUDE.md, AGENTS.md and GEMINI.md, with a skills panel, new project and Graphify commands. Distributed as a manual .vsix download on the website.",
@@ -82,6 +97,7 @@ export const PROJECTS: Project[] = [
           "MIT license, inspired by Prumo, by St. Joseph Works.",
         ],
         alts: [
+          "Veritas Pro page on Agensi, with the US$ 12 price and the buy button",
           "Veritas home page with the animated terminal creating a project",
           "Cards for the per-stack conventions on the Veritas website",
           "Veritas extension page, with the .vsix download button and installation steps",
@@ -91,13 +107,18 @@ export const PROJECTS: Project[] = [
         ],
       },
       es: {
-        tagline: "Convenciones de ingeniería para agentes de IA, open source",
+        tagline: "Una skill de pago que convierte al agente de IA en un ingeniero sénior, a la venta en Agensi",
         description:
-          "Un plugin para Claude Code con una convención por stack (Vite, Next.js, NestJS, Django, React Native, Python, Bun + Hono) y reglas generales de principios, protección de datos y atomic design. Viene con la CLI create-veritas, publicada en npm, que crea un proyecto que ya funciona con las convenciones escritas dentro; una extensión para VS Code, Cursor y Windsurf que escribe las mismas convenciones en el formato de cada asistente de IA, y un sitio de documentación en tres idiomas.",
-        role: "Autor: plugin, CLI, extensión, sitio y documentación",
+          "Veritas Pro es una sola skill, vendida en Agensi por US$ 12, con ocho módulos en inglés y portugués: cuatro blueprints de producción (Next.js, Vite + React con API en Bun + Hono, Django y React Native con Expo) y cuatro módulos especializados (SEO local, ahorro de tokens, auditoría de LGPD y cobros con Stripe). Cada blueprint construye el proyecto completo paso a paso, arma el design system con atomic design, compara decisiones de arquitectura y migra código desordenado sin detener el sistema. Debajo está Veritas gratuito y open source: plugin para Claude Code, CLI en npm, extensión para editores y sitio en tres idiomas.",
+        role: "Autor: producto de pago, módulos, proyectos base, plugin, CLI, extensión y sitio",
         highlights: [
-          "20 skills en portugués, cada una revisada contra la versión de la biblioteca que describe, con 21 pruebas que validan el formato.",
-          "Plugin 2.1: instalar Veritas instala también Ponytail, de Dietrich Gebert (MIT), y Graphify, de Graphify Labs (Apache-2.0), cuya skill oficial se empaqueta sin cambios. La skill mapa-do-codigo indica cuándo conviene el grafo y cuándo basta la búsqueda común.",
+          "Una skill, ocho módulos: el agente lee un enrutador corto, elige el módulo del pedido y carga solo ese, para tener profundidad sin llenar el contexto.",
+          "Cuatro proyectos base probados de verdad antes de publicar (tipos, pruebas y build en todos; lint y pruebas con Postgres real donde aplica): Next.js con Better Auth y Drizzle; Vite + Hono con sesión en cookie y OpenAPI generado de los esquemas; Django 6 con HTMX y CSP; Expo con EAS Update.",
+          "El mismo método de design system en los cuatro: presupuesto de colores 60-30-10, escala tipográfica, grilla de espaciado, tema claro y oscuro, y átomos, moléculas y organismos con accesibilidad por componente.",
+          "Módulos especializados: auditoría de SEO local con 38 verificaciones, auditoría de LGPD con mapa de datos y guía de incidentes ante la ANPD, Stripe con créditos que nunca se otorgan ni se gastan dos veces, y un método para medir y reducir el desperdicio de tokens.",
+          "Aprobada en el análisis de seguridad y la revisión de Agensi; cobro en USDC a través de Zoneless.",
+          "Base gratuita: 25 skills open source en portugués, cada una revisada contra la versión de la biblioteca que describe, con 21 pruebas que validan el formato.",
+          "Plugin 2.3: instalar Veritas instala también Ponytail, de Dietrich Gebert (MIT), y Graphify, de Graphify Labs (Apache-2.0), cuya skill oficial se empaqueta sin cambios. La skill mapa-do-codigo indica cuándo conviene el grafo y cuándo basta la búsqueda común.",
           "CLI create-veritas en npm: genera proyectos Vite y Next.js que compilan a la primera, con .veritas/, AGENTS.md y CLAUDE.md; init agrega las convenciones a un proyecto existente sin tocar lo que ya está escrito.",
           "Cada pregunta de la CLI tiene una flag; en un terminal sin nadie del otro lado, la respuesta que falta es un error, nunca un valor elegido en silencio.",
           "Extensión para VS Code, Cursor y Windsurf: escribe las reglas en el formato nativo de Cursor (.mdc), Copilot, Windsurf, Cline, Roo, Continue, CLAUDE.md, AGENTS.md y GEMINI.md, con panel de skills, proyecto nuevo y comandos de Graphify. Distribuida por descarga manual del .vsix en el sitio.",
@@ -105,6 +126,7 @@ export const PROJECTS: Project[] = [
           "Licencia MIT, inspirado en Prumo, de St. Joseph Works.",
         ],
         alts: [
+          "Página de Veritas Pro en Agensi, con el precio de US$ 12 y el botón de compra",
           "Página de inicio de Veritas con el terminal animado creando un proyecto",
           "Tarjetas de las convenciones por stack en el sitio de Veritas",
           "Página de la extensión de Veritas, con el botón para descargar el .vsix y el paso a paso de instalación",

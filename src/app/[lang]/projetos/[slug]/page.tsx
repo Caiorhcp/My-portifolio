@@ -77,9 +77,23 @@ export default async function ProjectPage({ params }: PageProps<"/[lang]/projeto
                 <dd>{(t.stack ?? p.stack).join(", ")}</dd>
               </div>
               <div className="flex flex-col gap-2 pt-2">
+                {p.store && (
+                  <a href={p.store} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-page bg-brand px-4 py-2.5 font-medium text-on-brand hover:bg-brand-hover">
+                    {d.projects.buy} <ArrowUpRight size={16} aria-hidden />
+                  </a>
+                )}
                 {p.site && (
-                  <a href={siteFor(p, lang)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 rounded-page bg-brand px-4 py-2.5 font-medium text-on-brand hover:bg-brand-hover">
-                    {d.projects.open} <ArrowUpRight size={16} aria-hidden />
+                  <a
+                    href={siteFor(p, lang)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={
+                      p.store
+                        ? "inline-flex items-center gap-1 font-medium text-brand underline underline-offset-4"
+                        : "inline-flex items-center gap-1 rounded-page bg-brand px-4 py-2.5 font-medium text-on-brand hover:bg-brand-hover"
+                    }
+                  >
+                    {p.store ? d.projects.openFree : d.projects.open} <ArrowUpRight size={16} aria-hidden />
                   </a>
                 )}
                 {p.repo ? (
