@@ -36,7 +36,7 @@ export const PROJECTS: Project[] = [
     stack: ["Agent Skills", "Claude Code", "Next.js", "Vite", "Hono", "Django", "React Native", "TypeScript", "Python"],
     repo: "https://github.com/Caiorhcp/veritas",
     site: "https://veritasdev.vercel.app",
-    store: "https://www.agensi.io/skills/veritas-pro-production-blueprints-for-web-mobile",
+    store: "https://www.agensi.io/skills/veritas-pro-ship-production-apps-with-your-ai-agent",
     images: [
       { src: "/img/veritas-pro-agensi.webp", width: 1440, height: 900 },
       { src: "/img/veritas-inicio.webp", width: 1440, height: 900 },
